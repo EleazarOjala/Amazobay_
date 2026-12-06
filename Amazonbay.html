@@ -1,69 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AMAZOBAY HOUSE</title>
 <style>
-body{margin:0;font-family:Arial;background:#f4f4f4}
-.top{background:#111;color:white;padding:18px;text-align:center}
-.top h1{margin:0;font-size:26px}
-.top p{color:#ffd700;margin:5px 0 0}
-.box{background:white;margin:12px;padding:14px;border-radius:14px}
-h3{margin:0 0 10px}
-.store{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #eee}
-.rank{font-weight:bold}
-.badge{background:gold;padding:3px 8px;border-radius:20px;font-size:12px}
-.empty{border:2px dashed #bbb;border-radius:14px;padding:25px;text-align:center;background:#fafafa;margin:12px}
-.empty h2{margin:5px 0}
-.btn{display:block;text-align:center;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold;margin:8px 0}
-.blue{background:#007bff;color:white}
-.green{background:#25D366;color:white}
-.black{background:#111;color:white}
-.gold{background:#ffd700;color:black}
-.split{display:flex;justify-content:space-between;background:white;margin:12px;padding:14px;border-radius:14px}
+*{box-sizing:border-box} body{margin:0;font-family:Arial;background:#f2f2f2;color:#111}
+.top{background:#000;color:#fff;padding:18px;text-align:center}
+.top h1{margin:0;font-size:24px;letter-spacing:1px}
+.top p{color:#f5c518;margin:5px 0 0;font-size:13px}
+.card{background:#fff;margin:12px;padding:16px;border-radius:14px}
+h2{margin:0 0 10px;font-size:18px}
+.store{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid #eee;border-radius:10px;margin-bottom:8px;text-decoration:none;color:#111}
+.store b{font-size:15px}.store span{font-size:12px;color:#666}
+.badge{background:#f5c518;padding:3px 8px;border-radius:20px;font-size:11px;font-weight:bold}
+.empty{border:2px dashed #ccc;border-radius:14px;padding:16px;text-align:center;background:#fff;margin:12px}
+.btn{display:block;width:100%;padding:14px;border:none;border-radius:10px;font-weight:bold;font-size:16px;margin-top:10px;cursor:pointer;text-decoration:none;text-align:center}
+.blue{background:#007bff;color:#fff}.black{background:#000;color:#fff}.green{background:#22c55e;color:#fff}.gold{background:#f5c518;color:#000}
+input,select{width:100%;padding:12px;margin-top:8px;border:1px solid #ddd;border-radius:10px}
+#signup{display:none}
+.paypal-box{background:#fffbe6;border:1px solid #f5c518;padding:12px;border-radius:10px;margin-top:10px;text-align:center}
 </style>
 </head>
 <body>
+<div class="top"><h1>AMAZOBAY HOUSE</h1><p>House of Goods • Survey • Edit • Connect</p></div>
 
-<div class="top">
-<h1>AMAZOBAY HOUSE</h1>
-<p>House of Goods • Survey • Edit • Connect</p>
+<div class="card"><h2>🏆 MOST RANKING STORES - Finya kuingia</h2>
+<a class="store" href="https://www.amazon.com" target="_blank"><div><b>#1 Amazon</b><br><span>4.9 ★ • Top Store</span></div><span class="badge">TOP ⭐</span></a>
+<a class="store" href="https://www.ebay.com" target="_blank"><div><b>#2 eBay</b><br><span>4.8 ★</span></div><span>Open →</span></a>
+<a class="store" href="https://www.walmart.com" target="_blank"><div><b>#3 Walmart</b><br><span>4.7 ★</span></div><span>Open →</span></a>
+<a class="store" href="https://www.etsy.com" target="_blank"><div><b>#4 Etsy</b><br><span>4.6 ★</span></div><span>Open →</span></a>
+<a class="store" href="https://www.shopify.com" target="_blank"><div><b>#5 Shopify</b><br><span>4.5 ★</span></div><span>Open →</span></a>
 </div>
 
-<div class="box">
-<h3>🏆 MOST RANKING STORES</h3>
-<div class="store"><span><span class="rank">#1</span> Amazon</span><span class="badge">TOP</span></div>
-<div class="store"><span><span class="rank">#2</span> eBay</span><span>⭐ 4.8</span></div>
-<div class="store"><span><span class="rank">#3</span> Walmart</span><span>⭐ 4.7</span></div>
-<div class="store"><span><span class="rank">#4</span> Etsy</span><span>⭐ 4.6</span></div>
-<div class="store"><span><span class="rank">#5</span> Shopify</span><span>⭐ 4.5</span></div>
+<div class="card"><h2>🛍️ MOST RANKING SHOPS - Finya kuingia</h2>
+<a class="store" href="https://selar.com" target="_blank"><div><b>#1 Selar</b><br><span>4.9 ★ • Digital Shop</span></div><span>Open →</span></a>
+<a class="store" href="https://www.jumia.co.ke" target="_blank"><div><b>#2 Jumia</b><br><span>4.8 ★ • Kenya</span></div><span>Open →</span></a>
+<a class="store" href="https://gumroad.com" target="_blank"><div><b>#3 Gumroad</b><br><span>4.7 ★</span></div><span>Open →</span></a>
 </div>
 
-<div class="box">
-<h3>🏪 MOST RANKING SHOPS</h3>
-<div class="store"><span><span class="rank">#1</span> Selar</span><span class="badge">SELAR</span></div>
-<div class="store"><span><span class="rank">#2</span> Jumia</span><span>⭐ 4.7</span></div>
-<div class="store"><span><span class="rank">#3</span> Gumroad</span><span>⭐ 4.6</span></div>
-</div>
-
-<!-- HAPA NDIO SPACE ILIKUWA NA WATCH - SASA IMEBAKI WAZI -->
 <div class="empty">
-<p style="font-size:40px;margin:0">📦</p>
-<h2>EMPTY SPACE</h2>
+<div style="font-size:30px">📦</div>
+<h3>EMPTY SPACE</h3>
 <p>Hakuna Product bado.<br>Goods zitasimama hapa once tumetoka Survey.</p>
-<p style="color:#888;font-size:13px">Hii space ni ya ku-edit na ku-reconnect goods.</p>
-<a class="btn blue" href="#">▶ START SURVEY</a>
-<a class="btn black" href="#">✏️ EDIT GOODS HERE</a>
-<a class="btn green" href="#">🔗 RECONNECT</a>
+<p style="color:#666;font-size:13px">Hii space ni ya ku-edit na ku-reconnect goods.</p>
+<button class="btn blue" onclick="showSignup()">▶ START SURVEY</button>
+<button class="btn black" onclick="showSignup()">✏️ EDIT GOODS HERE</button>
+<button class="btn green" onclick="showSignup()">🔗 RECONNECT</button>
 </div>
 
-<div class="box">
-<h3>💰 MONEY SPLIT</h3>
+<div class="card"><h2>💰 MONEY SPLIT</h2>
 <p>Goods: Ksh 1,000</p>
-<p>You: Ksh 700 • Store: Ksh 200 • House: Ksh 100</p>
+<p><b>You: Ksh 700 • Store: Ksh 200 • House: Ksh 100</b></p>
+<div class="paypal-box">
+<b>💙 PayPal Active</b><br>
+<span style="font-size:13px">Lipa na PayPal hapa chini</span><br><br>
+<!-- BADILISHA paypal.me/JINA lako hapa chini -->
+<a class="btn blue" style="background:#003087" href="https://paypal.me/YOURNAME/10" target="_blank">Pay with PayPal - $10</a>
+<a class="btn blue" style="background:#0070ba" href="https://paypal.me/YOURNAME" target="_blank">Pay with PayPal - Any Amount</a>
+<p style="font-size:12px;color:#666">Ukiwa na PayPal.me link yako, nitumie niweke hapa.</p>
+</div>
 </div>
 
-<a class="btn gold" href="#" style="margin:12px">🚀 GO TO SURVEY</a>
+<div class="card" id="signup">
+<h2>📝 FINISH SIGNING UP HAPA</h2>
+<p style="font-size:13px;color:#555">Jaza hapa ndio umalize Sign Up, hutoki kwenye web.</p>
+<input id="name" placeholder="Jina lako kamili">
+<input id="phone" placeholder="Namba ya simu / WhatsApp">
+<input id="email" placeholder="Email yako">
+<select id="choice"><option>Nataka Store gani?</option><option>Amazon</option><option>eBay</option><option>Walmart</option><option>Etsy</option><option>Selar</option><option>Jumia</option><option>Gumroad</option></select>
+<button class="btn green" onclick="finish()">✅ FINISH SIGN UP</button>
+<p id="done" style="display:none;color:green;font-weight:bold">✅ Asante! Umesha-sign up. Sasa chagua Store juu uanze.</p>
+</div>
 
+<div style="padding:0 12px 20px"><button class="btn gold" onclick="showSignup()">🚀 GO TO SURVEY</button></div>
+
+<script>
+function showSignup(){document.getElementById('signup').style.display='block';document.getElementById('signup').scrollIntoView({behavior:'smooth'});}
+function finish(){var n=document.getElementById('name').value;if(!n){alert('Weka jina kwanza');return;}document.getElementById('done').style.display='block';alert('Karibu '+n+'! Umesha-sign up kwa AMAZOBAY HOUSE');}
+</script>
 </body>
 </html>
